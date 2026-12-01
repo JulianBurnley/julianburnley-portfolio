@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-28T00:30:40.090Z",
+  "updatedAt": "2026-12-01T07:41:44.551Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
+    {
+      "id": "43ab6fe77e8e7e0d",
+      "title": "Nor’easter Churns Atlantic Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "published": "2026-12-01T05:00:00.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
     {
       "id": "0b5bf03985b7b835",
       "title": "The Stormy Southwest Pacific",

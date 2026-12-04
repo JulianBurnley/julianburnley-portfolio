@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-03T18:46:55.652Z",
+  "updatedAt": "2026-12-04T14:00:03.031Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
+    {
+      "id": "e187ae8f054ed9d9",
+      "title": "Major Storm Soaks Southern California",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "published": "2026-12-04T05:01:00.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
     {
       "id": "6f83f93e7875dd8e",
       "title": "I Am Artemis: Patricia Ortiz",
       "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
       "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helpin",
       "published": "2026-12-03T17:00:00.000Z",
-      "source": "NASA",
-      "category": "Climate science"
-    },
-    {
-      "id": "508a5fbc36540070",
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
-      "description": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likeliho",
-      "published": "2026-12-02T17:55:37.000Z",
       "source": "NASA",
       "category": "Climate science"
     },
@@ -35,15 +35,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
       "description": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
       "published": "2026-11-20T05:01:00.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
-    },
-    {
-      "id": "647549f4c6fdd7b0",
-      "title": "The Pacific’s Busy Storm Season",
-      "link": "https://science.nasa.gov/earth/earth-observatory/the-pacifics-busy-storm-season/",
-      "description": "Super Typhoon In-fa developed an unusually large eye, and the remnants of Typhoon Champi transitioned into an extratropical storm that targeted Alaska.",
-      "published": "2026-11-03T05:01:00.000Z",
       "source": "NASA Earth Observatory",
       "category": "Earth observation"
     }

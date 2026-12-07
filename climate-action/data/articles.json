@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:15:44.653Z",
+  "updatedAt": "2026-12-07T16:54:25.168Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
@@ -17,8 +17,8 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
       "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
       "published": "2026-12-04T05:01:00.000Z",
-      "source": "NASA",
-      "category": "Climate science"
+      "source": "NASA Earth Observatory",
+      "category": "Earth observation"
     },
     {
       "id": "43ab6fe77e8e7e0d",

@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-07T16:54:25.168Z",
+  "updatedAt": "2026-12-08T05:39:44.843Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
+    {
+      "id": "d0ebec0ee09cf0e8",
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "description": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "published": "2026-12-07T20:36:30.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
     {
       "id": "5222953c4e2d0a1d",
       "title": "INSPYRE",

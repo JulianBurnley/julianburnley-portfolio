@@ -1,51 +1,15 @@
 {
-  "updatedAt": "2026-12-08T05:39:44.843Z",
+  "updatedAt": "2026-12-09T18:52:50.638Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
-      "id": "d0ebec0ee09cf0e8",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "description": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "published": "2026-12-07T20:36:30.000Z",
+      "id": "47f184e1bb16e4ec",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+      "description": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+      "published": "2026-12-09T15:37:07.000Z",
       "source": "NASA",
       "category": "Climate science"
-    },
-    {
-      "id": "5222953c4e2d0a1d",
-      "title": "INSPYRE",
-      "link": "https://science.nasa.gov/gallery/inspyre/",
-      "description": "NASA’s INjected Smoke and PYRocumulonimbus Experiment (INSPYRE) campaign is designed to investigate how extreme wildfires can generate powerful thunderstorm-like clouds that inject smoke high into the atmosphere. By combining aircraft and g",
-      "published": "2026-12-04T23:14:51.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
-    },
-    {
-      "id": "e187ae8f054ed9d9",
-      "title": "Major Storm Soaks Southern California",
-      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "description": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "published": "2026-12-04T05:01:00.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
-    },
-    {
-      "id": "43ab6fe77e8e7e0d",
-      "title": "Nor’easter Churns Atlantic Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "description": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "published": "2026-12-01T05:00:00.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
-    },
-    {
-      "id": "0b5bf03985b7b835",
-      "title": "The Stormy Southwest Pacific",
-      "link": "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
-      "description": "Tropical Cyclone Xavier launched the basin’s storm season with a bang.",
-      "published": "2026-11-20T05:01:00.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
     }
   ]
 }

@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-09T18:52:50.638Z",
+  "updatedAt": "2026-12-10T20:47:20.445Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
-      "id": "47f184e1bb16e4ec",
-      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-      "link": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-      "description": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-      "published": "2026-12-09T15:37:07.000Z",
+      "id": "0b09f004d031e527",
+      "title": "A Wet Turnaround for the Four Corners",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "published": "2026-12-10T05:01:00.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
+    {
+      "id": "a3f49b5fe99b1a14",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "published": "2026-12-09T20:41:16.000Z",
       "source": "NASA",
       "category": "Climate science"
     }

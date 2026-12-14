@@ -1,13 +1,22 @@
 {
-  "updatedAt": "2026-12-11T21:53:55.334Z",
+  "updatedAt": "2026-12-14T22:24:31.257Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
-      "id": "c078c6b604de9ebd",
-      "title": "Falling Object with Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object",
-      "published": "2026-12-11T17:04:24.000Z",
+      "id": "f66937d946656674",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "description": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equa",
+      "published": "2026-12-14T19:08:48.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
+    {
+      "id": "4e73fd5640d6763f",
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "published": "2026-12-14T05:01:00.000Z",
       "source": "NASA",
       "category": "Climate science"
     },

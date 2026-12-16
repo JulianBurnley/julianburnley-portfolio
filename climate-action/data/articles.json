@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:24:31.257Z",
+  "updatedAt": "2026-12-16T01:04:27.274Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
@@ -17,8 +17,8 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
       "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
       "published": "2026-12-14T05:01:00.000Z",
-      "source": "NASA",
-      "category": "Climate science"
+      "source": "NASA Earth Observatory",
+      "category": "Earth observation"
     },
     {
       "id": "d509c6c2d72b4a5f",

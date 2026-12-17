@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-16T15:55:43.127Z",
+  "updatedAt": "2026-12-17T11:37:39.162Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
+    {
+      "id": "ca8660b6b6671a12",
+      "title": "Terra’s Parting Shot",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "published": "2026-12-17T05:00:00.000Z",
+      "source": "NASA",
+      "category": "Climate science"
+    },
     {
       "id": "4e73fd5640d6763f",
       "title": "Record Heat in California’s Coastal Waters",

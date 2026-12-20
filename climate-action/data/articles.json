@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:06:34.757Z",
+  "updatedAt": "2026-12-20T10:45:33.989Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
@@ -8,15 +8,6 @@
       "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
       "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO ",
       "published": "2026-12-18T16:00:00.000Z",
-      "source": "NASA",
-      "category": "Climate science"
-    },
-    {
-      "id": "7130fc2768d7a5fb",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "description": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrate",
-      "published": "2026-12-18T15:27:54.000Z",
       "source": "NASA",
       "category": "Climate science"
     },

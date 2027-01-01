@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:45:17.086Z",
+  "updatedAt": "2027-01-01T13:35:19.285Z",
   "editorialPolicy": "Automated metadata from approved official feeds. Full articles remain with their publishers.",
   "articles": [
     {
@@ -17,15 +17,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
       "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
       "published": "2026-12-17T05:00:00.000Z",
-      "source": "NASA Earth Observatory",
-      "category": "Earth observation"
-    },
-    {
-      "id": "4e73fd5640d6763f",
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "published": "2026-12-14T05:01:00.000Z",
       "source": "NASA Earth Observatory",
       "category": "Earth observation"
     },
